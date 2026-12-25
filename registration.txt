@@ -4,4 +4,4 @@ Student ID: 100001
 Full Name: Abebe Kebede
 Department: Computer Science
 Email: abebe@gmail.com
-Phone: 0912345678a
+Phone: 0912345678
